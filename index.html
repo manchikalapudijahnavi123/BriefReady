@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BriefReady | Project Clarity Starts Here</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <span class="logo-icon">B</span>
+            BriefReady
+        </div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#analyser">Analyse</a>
+            <a href="#features">Features</a>
+        </div>
+
+        <a href="#analyser" class="nav-button">Get Started ↗</a>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="badge">
+            ✦ YOUR PROJECT CLARITY ASSISTANT
+        </div>
+
+        <h1>
+            Great projects begin<br>
+            with <span>clear requirements.</span>
+        </h1>
+
+        <p class="hero-description">
+            Turn confusing client messages into structured project briefs.
+            Understand what's clear, what's missing and what needs attention
+            before you start building.
+        </p>
+
+        <a href="#analyser" class="primary-button">
+            Analyse Your Project →
+        </a>
+
+        <p class="small-text">
+            Designed for freelancers, developers and small teams.
+        </p>
+
+    </section>
+
+
+    <!-- Analyser -->
+    <section class="analyser-section" id="analyser">
+
+        <div class="section-heading">
+
+            <span class="section-label">PROJECT ANALYSER</span>
+
+            <h2>Let's get your project clear.</h2>
+
+            <p>
+                Start by pasting the project request you received from your client.
+            </p>
+
+        </div>
+
+
+        <div class="input-card">
+
+            <div class="card-top">
+
+                <div>
+                    <h3>Project Description</h3>
+                    <p>Enter the original message from your client.</p>
+                </div>
+
+                <span class="status-badge">● Ready to analyse</span>
+
+            </div>
+
+
+            <textarea
+                id="projectInput"
+                placeholder="Example: I need a modern website for my bakery with online ordering, an attractive design and a contact page. I would like it completed as soon as possible..."
+            ></textarea>
+
+
+            <div class="input-footer">
+
+                <span>✦ Keep the original client message intact.</span>
+
+                <button class="analyse-button" id="analyseBtn">
+                    Analyse Requirements →
+                </button>
+
+            </div>
+
+        </div>
+<div id="resultsSection" class="results-section" style="display: none;">
+
+    <h2>Your Project Analysis</h2>
+
+    <div id="analysisResults"></div>
+
+</div>
+    </section>
+
+
+    <!-- Features -->
+    <section class="features" id="features">
+
+        <div class="section-heading">
+
+            <span class="section-label">HOW BRIEFREADY HELPS</span>
+
+            <h2>Clarity in three simple categories.</h2>
+
+            <p>
+                Understand every part of your client's request.
+            </p>
+
+        </div>
+
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+
+                <div class="feature-icon purple">✓</div>
+
+                <h3>Confirmed</h3>
+
+                <p>
+                    Requirements that are clearly mentioned
+                    in the client's original message.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon orange">?</div>
+
+                <h3>Unclear</h3>
+
+                <p>
+                    Vague statements that need further
+                    explanation from the client.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon blue">+</div>
+
+                <h3>Missing</h3>
+
+                <p>
+                    Important project details that
+                    haven't been provided yet.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="logo">
+            <span class="logo-icon">B</span>
+            BriefReady
+        </div>
+
+        <p>Less confusion. Better projects.</p>
+
+        <span>Built by ALGO AVENGERS | 2026</span>
+
+    </footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
